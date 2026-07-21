@@ -1,0 +1,56 @@
+.container {
+  max-width: 600px;
+  margin: 2rem auto;
+  font-family: system-ui, sans-serif;
+}
+
+textarea {
+  width: 100%;
+  padding: 0.75rem;
+  font-size: 1rem;
+  box-sizing: border-box;
+}
+
+button {
+  margin-top: 0.5rem;
+  padding: 0.5rem 1.5rem;
+  cursor: pointer;
+}
+
+.error {
+  color: #c0392b;
+}
+
+.classification {
+  margin-top: 1.5rem;
+}
+
+.badge {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  margin-right: 0.5rem;
+  border-radius: 12px;
+  background: #eee;
+  font-size: 0.85rem;
+}
+
+.severity-critical {
+  background: #ffcdd2;
+}
+.severity-high {
+  background: #ffe0b2;
+}
+.severity-medium {
+  background: #fff9c4;
+}
+.severity-low {
+  background: #c8e6c9;
+}
+
+.draft-response {
+  margin-top: 1.5rem;
+  white-space: pre-wrap;
+  background: #f9f9f9;
+  padding: 1rem;
+  border-radius: 8px;
+}

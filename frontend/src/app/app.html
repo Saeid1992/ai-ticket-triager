@@ -1,0 +1,33 @@
+<div class="container">
+  <h1>AI Ticket Triager</h1>
+
+  <textarea
+    [(ngModel)]="ticketText"
+    placeholder="Paste a support ticket here..."
+    rows="6"
+  ></textarea>
+
+  <button (click)="submitTicket()" [disabled]="isLoading()">
+    {{ isLoading() ? 'Analyzing...' : 'Triage Ticket' }}
+  </button>
+
+  @if (errorMessage()) {
+    <p class="error">{{ errorMessage() }}</p>
+  }
+
+  @if (classification(); as c) {
+    <div class="classification">
+      <span class="badge severity-{{ c.severity }}">{{ c.severity }}</span>
+      <span class="badge">{{ c.category }}</span>
+      <span class="badge">{{ c.sentiment }}</span>
+      <p class="summary">{{ c.summary }}</p>
+    </div>
+  }
+
+  @if (draftResponse()) {
+    <div class="draft-response">
+      <h3>Draft Response</h3>
+      <p>{{ draftResponse() }}</p>
+    </div>
+  }
+</div>
